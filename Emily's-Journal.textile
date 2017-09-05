@@ -1,3 +1,7 @@
 8/31
 20 minutes (6:10 pm - 6:30 pm)
 Reading about CNNs, studying Alex's code.  
+
+9/5
+2 hours (10 am - 12 pm)
+CNN research, TensorFlow tutorials on image recognition
