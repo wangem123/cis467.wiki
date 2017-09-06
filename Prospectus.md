@@ -2,8 +2,10 @@
 
 ## Team Description
 ### Vander Klipp, Joel:
-* // add technical strength
-* // add growth
+* Strengths
+  * Python
+* Growth
+  * CNN, most technology to be used
 ### Vansteel, Alex:
 * Strengths 
   * Keras, TFLearn, OpenCV, Numpy, Python backend
@@ -38,6 +40,13 @@ An additional stage third stage may be implemented to allow the network to deter
 
 * 3.07. Strive to fully understand the specifications for software on which they work.
 
-* 7.03. Credit fully the work of others and refrain from taking undue credit.7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
+* 3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+
+* 7.03. Credit fully the work of others and refrain from taking undue credit.
+
+* 7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
 
 * 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
+* 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+
