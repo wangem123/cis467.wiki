@@ -12,8 +12,8 @@
 * Growth
   * CNN with video, implementation of model into application
 ### Wang, Emily:
-* // add technical strength
-* // add growth
+* Python, project organization (scrum, KanBan), C++
+* CNN, 
 
 ## Project Design
 
