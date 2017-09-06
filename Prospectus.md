@@ -29,6 +29,7 @@ An additional stage third stage may be implemented to allow the network to deter
 * OpenCV
 * Pygame
 * Python IMaging Library (PIL)
+* Datasets TBD
 
 ### **Ethical considerations**
 * 1.01. Accept full responsibility for their own work
