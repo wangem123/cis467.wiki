@@ -12,8 +12,10 @@
 * Growth
   * CNN with video, implementation of model into application
 ### Wang, Emily:
-* Python, project organization (scrum, KanBan), C++
-* CNN, 
+* Strengths 
+  * Python, project organization (scrum, KanBan), C++
+* Growth
+  * CNN, CNN APIs, camera implementation
 
 ## Project Design
 
