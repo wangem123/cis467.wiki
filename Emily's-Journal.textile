@@ -5,3 +5,9 @@ Reading about CNNs, studying Alex's code.
 9/5
 2 hours (10 am - 12 pm)
 CNN research, TensorFlow tutorials on image recognition
+
+9/7
+1 hour (5 pm - 6 pm)
+Searching for facial expressions databases
+
+Total Time: 3 hours and 20 minutes
