@@ -1,3 +1,8 @@
-09/04
-15 Min
+#### 09/04
+##### 15 Min
 Looked at Alex's repo and article, read a bit on Convolutional Neural Networks
+
+#### 09/08
+##### 40 min
+Github bootcamp
+![](https://github.com/JoelVK/bootcamp-git/blob/master/GithubBootcamp.png)
