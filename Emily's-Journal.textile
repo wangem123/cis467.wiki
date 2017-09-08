@@ -10,4 +10,9 @@ CNN research, TensorFlow tutorials on image recognition
 1 hour (5 pm - 6 pm)
 Searching for facial expressions databases
 
-Total Time: 3 hours and 20 minutes
+9/8
+30 minutes (12:30 pm - 1 pm)
+Github bootcamp
+
+
+Total Time: 3 hours and 50 minutes
