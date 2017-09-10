@@ -6,3 +6,7 @@ Looked at Alex's repo and article, read a bit on Convolutional Neural Networks
 ##### 40 min
 Github bootcamp
 ![](https://github.com/JoelVK/bootcamp-git/blob/master/GithubBootcamp.png)
+
+#### 09/08
+##### 2 hours
+Further research/understanding of CNNs, and TensorFlow tutorial
