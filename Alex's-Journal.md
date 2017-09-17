@@ -11,4 +11,11 @@
   * Create feasibility and sprint milestones
   * Create labels
   * Assign stories to labels and milestones
-  * Look at databases
+  * Look at data-sets
+* 2017.09.13 (01:00)
+  * Select data-set after looking at more and requesting access
+  * Add data-set to Google Drive and create share link to folder
+* 2017.09.14 (01:20)
+  * Team Meeting to discuss feasibility report
+* 2017.09.17
+  * Contribute to feasibility report
