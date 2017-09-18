@@ -19,3 +19,5 @@
   * Team Meeting to discuss feasibility report
 * 2017.09.17
   * Contribute to feasibility report
+* 2017.09.18 (01:00)
+  * Copy feasibility report into wiki
