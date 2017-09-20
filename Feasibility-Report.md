@@ -14,6 +14,7 @@ Our repository will be organized into several feature branches for the networkin
 
 ### Client/Server Organization 
 <a href="https://ibb.co/nrBM4Q"><img src="https://preview.ibb.co/fe5QW5/clientserver.png" alt="clientserver" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>
+
 Our system will have clients run the CNN to process images retrieved from webcam. The output will be sent periodically along with text messages to the server.The server will select an image corresponding with the appropriate emotion from the results received by the client. Finally the server will pass the message and image along to the receiving client.
 
 ### Protocols
