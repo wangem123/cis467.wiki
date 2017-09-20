@@ -1,18 +1,17 @@
 # Embedded
-### Language
-* Python3
-### Frameworks/API
-* Keras
-* TFLearn
-* OpenCV
-* Numpy
-* Pandas
-* Socket
-### Repo Organization
-* The master branch will be the final production branch
-* A SIT branch will be created for testing and integration
-* Each feature will have its own branch
-* Development branches will be pulled from the feature branch
+
+### Overview
+
+We are attempting to create a pseudo anonymous chat service which will allow two users to communicate with each other through text, and be able to see each other's emotional responses without needing to see each other's faces or hear voice via a dynamic avatar.
+
+### Languages, Frameworks, Libraries, and APIs
+
+We will be using python 3 for the project as it supports the libraries needed for networking and the neural network we will use. We will be using TFlearn, Keras, and Numpy to create our neural network. OpenCV is the library we will use for video and image processing and interfacing with the CNN. The standard socket library will suffice for our networking component. Since our GUI is simple and of minimal importance, we will use TKinter. 
+
+### Code Repository Organization
+
+Our repository will be organized into several feature branches for the networking, GUI, and CNN. There will be an SIT branch created for testing and integration. Lastly, the master branch will be the production branch, which will have only code that is tested and integrated from the SIT branch. Development branches will be pulled from their respective feature branches.
+
 ### Client/Server Organization 
 <a href="https://ibb.co/nrBM4Q"><img src="https://preview.ibb.co/fe5QW5/clientserver.png" alt="clientserver" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>
 * Client1 runs CNN to process images retrieved from webcam
