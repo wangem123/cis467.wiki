@@ -14,13 +14,12 @@ Our repository will be organized into several feature branches for the networkin
 
 ### Client/Server Organization 
 <a href="https://ibb.co/nrBM4Q"><img src="https://preview.ibb.co/fe5QW5/clientserver.png" alt="clientserver" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>
-* Client1 runs CNN to process images retrieved from webcam
-* Client1 sends CNN output along with message to server
-* Server selects image based on input from Client1
-* Server sends message and image to Client2
-* Client2 receives message and image
+Our system will have clients run the CNN to process images retrieved from webcam. The output will be sent periodically along with text messages to the server.The server will select an image corresponding with the appropriate emotion from the results received by the client. Finally the server will pass the message and image along to the receiving client.
+
 ### Protocols
-* Standard TCP and UDP protocols will be used
+
+Standard TCP and UDP protocols will be used for the networking portion of the project.
+
 ### Non-Trivial Requirements
 * Map labels to images from corresponding directories for the data-set to train the CNN.
   * Obtain file name for image
