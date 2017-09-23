@@ -10,3 +10,11 @@ Github bootcamp
 #### 09/09
 ##### 2 hours
 Further research/understanding of CNNs, and TensorFlow tutorial
+
+### 09/17
+#### 40 min
+Contributed to Feasibility Study Document.
+
+### 09/20
+#### 30 min
+Added to feasibility study.
