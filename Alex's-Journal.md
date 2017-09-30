@@ -17,7 +17,7 @@
   * Add data-set to Google Drive and create share link to folder
 * 2017.09.14 (01:30)
   * Team Meeting to discuss feasibility report
-* 2017.09.17
+* 2017.09.17 (00:45)
   * Contribute to feasibility report
 * 2017.09.18 (01:00)
   * Copy feasibility report into wiki
@@ -30,5 +30,9 @@
 * 2017.09.24 (04:00)
   * define function to create label for images
   * create numpy array of images and labels for CNN
+* 2017.09.26 (04:00)
+  * work on CNN model
+* 2017.09.30 (07:00)
+  * continue work on CNN model
 
-Total Hours: 18:00
+Total Hours: 22.75
