@@ -23,4 +23,16 @@ Met with group to discuss feasibility report and adding new features.
 30 minutes (6:10 pm - 6:40 pm)
 Editing feasibility report and zenhub board.
 
-Total Time: 5 hours and 20 minutes
+9/23
+2 hours 
+Setting up python environment and initializing repo.  Looking at chosen dataset
+
+10/3
+2 hours
+Creating UDP client and server in python
+
+10/9
+4 hours
+Creating Sprint 1 presentation
+
+Total Time: 15 hours and 20 minutes
