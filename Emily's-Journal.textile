@@ -32,7 +32,7 @@ Setting up python environment and initializing repo.  Looking at chosen dataset
 Creating UDP client and server in python
 
 10/9
-4 hours
-Creating Sprint 1 presentation
+5 hours and 30 minutes
+Creating Sprint 1 presentation.  Trying to get client and server better
 
-Total Time: 15 hours and 20 minutes
+Total Time: 16 hours and 50 minutes
