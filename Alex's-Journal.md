@@ -34,5 +34,13 @@
   * work on CNN model
 * 2017.09.30 (07:00)
   * continue work on CNN model
+* 2017.10.07 (08:00)
+  * research into different CNN model structures
+  * create base model
+  * work on processing images
+* 2017.10.08 (09:00)
+  * restructure project dir
+  * create class to manage dataset 
+  * run training sessions to test dir structure calls
 
-Total Hours: 22.75
+Total Hours: 42:45
