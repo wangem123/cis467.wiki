@@ -35,4 +35,8 @@ Creating UDP client and server in python
 5 hours and 30 minutes
 Creating Sprint 1 presentation.  Trying to get client and server better
 
-Total Time: 16 hours and 50 minutes
+10/11
+2 hours
+Learning about TKinter and creating a simple GUI
+
+Total Time: 18 hours and 50 minutes
