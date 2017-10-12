@@ -39,4 +39,8 @@ Creating Sprint 1 presentation.  Trying to get client and server better
 2 hours
 Learning about TKinter and creating a simple GUI
 
-Total Time: 18 hours and 50 minutes
+10/12
+2 hours
+Meeting with group and getting GUI to display emojis
+
+Total Time: 20 hours and 50 minutes
