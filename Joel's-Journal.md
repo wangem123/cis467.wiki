@@ -1,25 +1,44 @@
-##### 09/04
-15 Min
+##### 09/04 (15 Min)
 
 Looked at Alex's repo and article, read a bit on Convolutional Neural Networks
 
-##### 09/08
-40 min
+##### 09/08 (40 min)
 
 Github bootcamp
 ![](https://github.com/JoelVK/bootcamp-git/blob/master/GithubBootcamp.png)
 
-##### 09/09
-2 hours
+##### 09/09 (2 hours)
 
 Further research/understanding of CNNs, and TensorFlow tutorial
 
-##### 09/17
-40 min
+##### 09/17 (40 min)
 
 Contributed to Feasibility Study Document.
 
-##### 09/20
-30 min
+##### 09/20 (30 min)
 
 Added to feasibility study.
+
+##### 09/26 (2 hours)
+
+- researched opencv, made prototype webcam access
+
+##### 09/29 (1 hour)
+
+- debugging webcam in python3, trying to figure out how to get it to work
+
+##### 10/01 - 10/02 (1 hour)
+
+- still more debugging/research on webcam access, uninstalling/reinstalling opencv from source etc.
+
+##### 10/11 (5.75 hours)
+
+- researched alternative webcam access, and got working. Worked on basic client/server (missed Emily's new branch. will pull and integrate soon.)
+
+##### 10/14 (40 min)
+
+- wrote up project design suggestion doc and posted to shared google drive
+
+##### 10/15 (45 min)
+
+- clean up webcam access, integrated with opencv portion to allow image manipulation, updated branch README
