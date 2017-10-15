@@ -1,6 +1,6 @@
 ##### 09/04 (15 Min)
 
-Looked at Alex's repo and article, read a bit on Convolutional Neural Networks
+- Looked at Alex's repo and article, read a bit on Convolutional Neural Networks
 
 ##### 09/08 (40 min)
 
@@ -9,15 +9,15 @@ Github bootcamp
 
 ##### 09/09 (2 hours)
 
-Further research/understanding of CNNs, and TensorFlow tutorial
+- Further research/understanding of CNNs, and TensorFlow tutorial
 
 ##### 09/17 (40 min)
 
-Contributed to Feasibility Study Document.
+- Contributed to Feasibility Study Document.
 
 ##### 09/20 (30 min)
 
-Added to feasibility study.
+- Added to feasibility study.
 
 ##### 09/26 (2 hours)
 
@@ -42,3 +42,5 @@ Added to feasibility study.
 ##### 10/15 (45 min)
 
 - clean up webcam access, integrated with opencv portion to allow image manipulation, updated branch README
+
+Total Time: 15 hours 15 min
