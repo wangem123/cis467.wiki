@@ -31,7 +31,7 @@ Github bootcamp
 
 - still more debugging/research on webcam access, uninstalling/reinstalling opencv from source etc.
 
-##### 10/11 (5.75 hours)
+##### 10/11 (5 hours 45 min)
 
 - researched alternative webcam access, and got working. Worked on basic client/server (missed Emily's new branch. will pull and integrate soon.)
 
@@ -43,4 +43,7 @@ Github bootcamp
 
 - clean up webcam access, integrated with opencv portion to allow image manipulation, updated branch README
 
-Total Time: 15 hours 15 min
+##### 10/16 (1 hour 15 min)
+- small change to webcam access. updates to zenhub board, research on integration.
+
+Total Time: 16 hours 30 min
