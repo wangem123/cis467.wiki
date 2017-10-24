@@ -46,4 +46,10 @@ Github bootcamp
 ##### 10/16 (1 hour 15 min)
 - small change to webcam access. updates to zenhub board, research on integration.
 
-Total Time: 16 hours 30 min
+##### 10/23 (1 hour 30 min)
+- worked on client/server
+
+##### 10/24 (1 hour 45 min)
+- working basic implementation of server
+
+Total Time: 19 hours 45 min
