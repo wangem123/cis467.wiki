@@ -42,5 +42,11 @@
   * restructure project dir
   * create class to manage dataset 
   * run training sessions to test dir structure calls
+* 2017.10.20 (02:00)
+  * research and find pre-trained face detection [haarcascade]
+* 2017.10.24 (06:00)
+  * create demo to show CNN model
+    * show loading models
+    * implement processing webcam images through CNN
 
-Total Hours: 42:45
+Total Hours: 50:45
