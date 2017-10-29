@@ -48,5 +48,13 @@
   * create demo to show CNN model
     * show loading models
     * implement processing webcam images through CNN
+* 2017.10.25 - 2017.10.28 (02:00)
+  * run model training overnight/workday
+  * analyze model and make adjustments
+* 2017.10.29 (03:00)
+  * add second dataset
+  * read csv file as pixel to analyse as image
+  * run training on new dataset and compare models
 
-Total Hours: 50:45
+
+Total Hours: 55:45
