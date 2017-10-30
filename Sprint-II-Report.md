@@ -30,7 +30,7 @@ When integrating, we found that tkinter can be tricky with multithreaded program
 Complete the integration with the client and server running the CNN model and displaying the emotion image. Work out Improve speed and responsiveness of UI.
 
 ## Burndown Chart
-![Chart](https://drive.google.com/open?id=0B0XpUwotd3d0cmpSNlZiOFJkUjg)
+![Chart](https://github.com/wangem123/cis467/blob/master/Screenshot%20from%202017-10-30%2015-52-59.png)
 
 We forgot to assign values to our tasks, resulting in the cliff.
 ## Conclusion
