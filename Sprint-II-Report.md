@@ -9,13 +9,18 @@ The CNN is built with the TensorFlow backend and the Keras library as the front 
 The chat program will utilize a UDP client server to send and receive messages and information from the CNN. It will process snap-shot images from the webcam to be processed by the CNN and determine the best guess for emotion to transfer that information between clients. 
 
 ## Intended Progress
-
+The primary goal of Sprint II was to create the server and client chat system and integrate it with the GUI. The secondary goal was to continue training and improving the CNN model and begin implementing it within the system.
 
 ## Progress Reflection
 
 
+Training a single CNN model would take about 24 hours. At this point changes could be made to the initial parameters or image processing function to try training a new model. To assess the model, a demo script was created to show the webcam and process the image while displaying the predicted emotion on the screen. The model would commonly get stuck on one emotion and would be slow to change emotions, or not pick up a new emotion at all. The model accuracy was able to achieve 85% training accuracy, but only 46% testing accuracy.
+
+Kaggle, a website with datasets for competitions on the site, has the CSV for an old challenge containing the information for 28,709 image. This is the preliminary dataset for what is widely regarded as the best and most comprehensive dataset for human emotion. Switching to this dataset provided an increase to 94% on training data and 55% on testing for early models.
+
 ## Problems Encountered 
 
+The largest problem when concerning the CNN models is the lack of available datasets to the public. All the well known ones are either not complete enough for training a model, outdated and no longer available, or gated behind requests for access due to privacy for the dataset participants. Obtaining access to a dataset can take weeks while waiting on a response, and this is assuming that the requests for access are still being monitored. Originally, a request for access was set for the new dataset found on Kaggel, but the full dataset is now only available for graduate level work. The challenge with the preliminary dataset on Kaggel is that it comes in a CSV format, and not a directory of images. So learning how to use the power of OpenCV to access the file and convert the pixel strings into images to work with the dataset was a hurdle. 
 
 ## Projected Progress
 
