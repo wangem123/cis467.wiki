@@ -18,11 +18,19 @@ Training a single CNN model would take about 24 hours. At this point changes cou
 
 Kaggle, a website with datasets for competitions on the site, has the CSV for an old challenge containing the information for 28,709 image. This is the preliminary dataset for what is widely regarded as the best and most comprehensive dataset for human emotion. Switching to this dataset provided an increase to 94% on training data and 55% on testing for early models.
 
+Our first attempt at integration resulted in a slow, but functional program for chat and emotional recognition. More careful organization of code to allow for easier interfacing will make progress smoother going forwards.
+
 ## Problems Encountered 
 
 The largest problem when concerning the CNN models is the lack of available datasets to the public. All the well known ones are either not complete enough for training a model, outdated and no longer available, or gated behind requests for access due to privacy for the dataset participants. Obtaining access to a dataset can take weeks while waiting on a response, and this is assuming that the requests for access are still being monitored. Originally, a request for access was set for the new dataset found on Kaggel, but the full dataset is now only available for graduate level work. The challenge with the preliminary dataset on Kaggel is that it comes in a CSV format, and not a directory of images. So learning how to use the power of OpenCV to access the file and convert the pixel strings into images to work with the dataset was a hurdle. 
 
-## Projected Progress
-Complete the integration with the client and server running the CNN model and displaying the emotion image.
+When integrating, we found that tkinter can be tricky with multithreaded programs, requiring lots of work to make different threads communicate, and causing a slowdown in the UI.  
 
+## Projected Progress
+Complete the integration with the client and server running the CNN model and displaying the emotion image. Work out Improve speed and responsiveness of UI.
+
+## Burndown Chart
+![Chart](https://drive.google.com/open?id=0B0XpUwotd3d0cmpSNlZiOFJkUjg)
+
+We forgot to assign values to our tasks, resulting in the cliff.
 ## Conclusion
