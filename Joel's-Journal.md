@@ -52,4 +52,10 @@ Github bootcamp
 ##### 10/24 (1 hour 45 min)
 - working basic implementation of server
 
-Total Time: 19 hours 45 min
+##### 10/28 (5 hours 30 min)
+- work on integrating cnn, GUI and networking components
+
+##### 10/29 (8 hours 45 min)
+- got basic integrated model working
+
+Total Time: 34 hours 0 min
