@@ -14,13 +14,13 @@ The goal for the networking and UI portion of the project for sprint III was to 
 ## Progress Reflection
 On the networking and UI side, the progress went as expected. With the problem clearly defined (poor performance) the solution came down to a long session of deconstructing the program to not use the UI, to see if it was the root of the problem, as some forums suggested that tkinter does not play nice with multithreading. The solution as suggested by Alex was to change the process from using multiple threads to using multiprocessing.
 
-Alex please update CNN Progress
+For the CNN, the progress has been relatively stagnant. Multiple iterations of training have not lead to any significant increase in accuracy for testing. This stage of working on a CNN is the most time consuming for small, incremental changes. Accuracy was improved by a marginal amount, but only increased to 58%. 
 
 ## Problems encountered
 
 On the networking and UI side, once multiprocessing was enabled, race conditions showed that caused the UI to not be able to load the images to the surface, as it would access them when another process was writing, and break the process. The solution was using locks to avoid this problem.
 
-Alex please update.
+The largest problem with the CNN for this sprint is the short time frame. Small incremental improvements can sometimes take a long time to find the right change. The short time frame of this sprint was the largest blocker to any improvements to the CNN.
 
 ## Projected Progress
 For the final sprint, we will need to make the UI cleaner and make more sense to use. We would like to clean up the code and isolate the various functions back to their own files to be imported rather than having them all integrated in 1 single file.
