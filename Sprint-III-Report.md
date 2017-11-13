@@ -26,7 +26,8 @@ The largest problem with the CNN for this sprint is the short time frame. Small 
 For the final sprint, we will need to make the UI cleaner and make more sense to use. We would like to clean up the code and isolate the various functions back to their own files to be imported rather than having them all integrated in 1 single file.
 The poster and presentation is also on the agenda.
 
-## TODO: BURNDOWN CHART
+## Burndown Chart
+![](https://github.com/wangem123/cis467/blob/Sprint3/Screenshot%20from%202017-11-13%2015-23-23.png)
 
 ## Conclusion
 The project is moving along at a good clip, and the functionality is mostly there, what is left to do is mostly cosmetic improvements and refinements for the final product. We are positioned well to complete this project and our goals that we set out for ourselves.
