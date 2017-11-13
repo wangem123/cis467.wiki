@@ -61,4 +61,13 @@ Github bootcamp
 ##### 10/29 (8 hours 45 min)
 - got basic integrated model working
 
-Total Time: 38 hours 0 min
+##### 11/08 (15 min)
+- added new model path, tested
+
+##### 11/09 (2 hours 15 min)
+- debugging reason for slow boot time, constructed example without UI, researching alternatives.
+
+##### 11/13 (1 hour)
+- fixed race conditions causing broken image display in UI.
+
+Total Time: 41 hours 15 min
