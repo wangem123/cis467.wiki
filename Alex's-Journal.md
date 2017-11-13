@@ -55,6 +55,11 @@
   * add second dataset
   * read csv file as pixel to analyse as image
   * run training on new dataset and compare models
+* 2017.11.05 (04:00)
+  * work with training and testing models
+*2017.11.06 (02:00)
+  * update client to use new models
+  * clean up outdated models
+  * update images to correspond to new model
 
-
-Total Hours: 55:45
+Total Hours: 61:45
