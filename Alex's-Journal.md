@@ -57,9 +57,16 @@
   * run training on new dataset and compare models
 * 2017.11.05 (04:00)
   * work with training and testing models
-*2017.11.06 (02:00)
+* 2017.11.06 (02:00)
   * update client to use new models
   * clean up outdated models
   * update images to correspond to new model
+* 2017.11.23 (02:30)
+  * use diagram tool to create model of CNN for Lightning Talk
+  * work on slides for Lightning Talk
+* 2017.11.27 (03:00)
+  * use diagram tool to create more expansive model of CNN for poster
+  * find template for poster
+  * work on adding content to poster
 
-Total Hours: 61:45
+Total Hours: 67:15
