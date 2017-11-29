@@ -70,4 +70,16 @@ Github bootcamp
 ##### 11/13 (1 hour)
 - fixed race conditions causing broken image display in UI.
 
-Total Time: 41 hours 15 min
+##### 11/25 (40 min)
+- researched improvements on UI appearance/functionality.
+
+##### 11/26 (5 hours)
+- improved appearance and functionality for UI.
+
+##### 11/28 (5 hours)
+- worked on poster, added diagrams and sections, formatting for visual appeal
+
+##### 11/29 (30 min)
+- finished work on poster, added "tech used" section
+
+Total Time: 52 hours 25 min
