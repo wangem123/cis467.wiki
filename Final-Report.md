@@ -1,11 +1,23 @@
-# Abstract
+## Abstract
 
-# Introduction
+## Introduction
 
 # EmoChat
 
-# Ethics Reflection
+## Ethics Reflection
 
-# Teamwork Reflection
+## Teamwork Reflection
 
-# Conclusion
+### Joel Vander Klipp
+
+### Alexander Vansteel
+
+### Emily Wang
+
+## Conclusion
+### Lessons learned
+### Major difficulties
+### Things to do differently
+### Possible future enhancements
+### Keys for success
+### Things we wish we had known
