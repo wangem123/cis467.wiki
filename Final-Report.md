@@ -28,13 +28,25 @@ Each module doubles the size of image segment being analysed. The modules create
 Changing to the Xception model created a significant increase in both accuracy and performance. The final accuracy for training data is 66% and 58% on the testing data. The current standard for training data is around the 65% mark. To increase the accuracy while the program is running, an array is created to hold a sequence of outputs from the CNN. The array is then analysed and the most common output is then chosen as the prediction to report and send across the network. This allows for variance and incorrect predictions to be ignored and increases the likelihood of accurate predictions.
 
 ### Server
+
+// describe the server and what it does
+
 ### Client
+
+// describe the client and what it does
+
 ### GUI
+
+// describe the GUI
+
 ### Performance
-### Security
+
+// talk about the incredibly slow performance and start up time with threading and how multiprocessing fixed that
+
 ### Technical Growth // two areas
 
-## Ethics Reflection
+## Ethics Reflection 
+// give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project
 * 1.01. Accept full responsibility for their own work
 
 * 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
@@ -51,7 +63,7 @@ Changing to the Xception model created a significant increase in both accuracy a
 
 * 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
 ## Teamwork Reflection
-
+// How have you grown as professionals in your ability to work on a team?
 ### Joel Vander Klipp
 
 ### Alexander Vansteel
@@ -60,8 +72,23 @@ Changing to the Xception model created a significant increase in both accuracy a
 
 ## Conclusion
 ### Lessons learned
+
+
+
 ### Major difficulties
+
+The largest difficulty at the start of the project was finding a suitable dataset to train the CNN. Many of the available datasets out there are under tight regulations due to privacy issues. Many of the available datasets were lacking in a number of areas. Some were just not big enough for sufficient training. Others were not labeled or were missing labels. The missing labels was the main issue with the KDEF dataset. The most complete datasets outside the fer2013 were gated behind complicated request processes involving the legal department at the university were the dataset would be used, along with requirements that it only be used by graduate students. This causes problems setting back the planned progress of the first sprint. This was compounded by the fact that the core part of the project was centered around the CNN, and it did not have much room to begin working on the rest of the project till the base was there. 
+
 ### Things to do differently
+
+
+
 ### Possible future enhancements
+
+In the future, adding a voice option to the client would allow for the same kind of enhancement to a voice conversation as with the chat function. Additionally, a mobile application would fit much better into the current computing market. An app which would be able to access the front facing camera on a phone in place of the webcam with the same, or better, chat functionally would be able to have increased demand in the market compared to a chat program for a computer. Being able to link the computer version to the phone version would also allow for further reach into the marketplace. The issue with this would be the computing power required to have the model analyse the images in an efficient manor.
+
 ### Keys for success
+
+
+
 ### Things we wish we had known
