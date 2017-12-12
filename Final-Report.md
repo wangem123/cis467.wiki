@@ -67,10 +67,9 @@ Related to that, I learned a lot about project planning. Since this was larger i
 ## Ethics Reflection 
 // give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project
 * 1.01. Accept full responsibility for their own work
-
+  * Any work found to have a flaw by another team mate would be corrected by the initial person after it was brought to their attention. 
 * 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
-
-We were careful to make realistic goals for each sprint and for the project as a whole. Where we did not meet our expectations, we reevaluated and shifted.
+  * We were careful to make realistic goals for each sprint and for the project as a whole. Where we did not meet our expectations, we reevaluated and shifted.
 
 * 3.07. Strive to fully understand the specifications for software on which they work.
 
