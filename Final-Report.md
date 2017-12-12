@@ -94,6 +94,9 @@ Prior to this semester I had little experience integrating multiple different co
 Related to that, I learned a lot about project planning. Since this was larger in scope than anything I have taken on before, it helped me to learn about what good planning can do for a project, and how clear communication can be important to the success of the project.
 
 ### Alexander Vansteel
+Initially I planned on using this project to gain more experience with AI and a more in-depth look into exactly how a CNN is constructed. I did gain this experience I was seeking, but I also gained some that I was not expecting. Prior to this project, my experience with code either involved one of two extremes. The first extreme is from the previous projects completed for classes. Small projects that only really required one file or all fit into a single folder. The other end of the spectrum was experience from work with huge existing code bases involving multiple modules from one code base and service calls to other modules. 
+
+This project gave me experience setting up a multi module project and really made me think about how and why code is organised the way that it is. It gave me an appreciation for taking the time to plan out the bigger picture aspects of how the repository will be laid out. Having to go back through code and refactor it to improve organization can be an exponential pain. 
 
 ### Emily Wang
 
