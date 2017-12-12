@@ -68,22 +68,25 @@ Related to that, I learned a lot about project planning. Since this was larger i
 // give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project
 * 1.01. Accept full responsibility for their own work
   * Any work found to have a flaw by another team mate would be corrected by the initial person after it was brought to their attention. 
+
 * 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
   * We were careful to make realistic goals for each sprint and for the project as a whole. Where we did not meet our expectations, we reevaluated and shifted.
 
 * 3.07. Strive to fully understand the specifications for software on which they work.
-
-Each library and technology we integrated was researched before implementation.
+  * Each library and technology we integrated was researched before implementation.
 
 * 3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
-
+  * 
 * 7.03. Credit fully the work of others and refrain from taking undue credit.
-
+  * 
 * 7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
-
+  * 
 * 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+  *
 
 * 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+  *
+
 ## Teamwork Reflection
 // How have you grown as professionals in your ability to work on a team?
 ### Joel Vander Klipp
