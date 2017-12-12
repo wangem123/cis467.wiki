@@ -62,7 +62,6 @@ The first area of technical growth was in the development of the CNN. Only one g
 The second area of technical growth is less specific, and therefor, more applicable to any future project. This area is gaining the experience and beginning to train the skill of analyzing a job and breaking it down into a manageable project. This project started out as a high level goal with a little information on where to start and no information on what would happen in the middle of the project. Learning to deconstruct the projects, come up with goals, and achieve those goals would be the second area of technical growth that this project taught us. 
 
 ## Ethics Reflection 
-// give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project
 * 1.01. Accept full responsibility for their own work
   * Any work found to have a flaw by another team mate would be corrected by the initial person after it was brought to their attention. 
 
