@@ -12,6 +12,12 @@ A server will host the conversation between two clients. Each client will run th
 
 # EmoChat
 ### Dataset
+The CNN model was trained on two datasets. The first dataset for early iterations of the CNN was the Karolinska Directed Emotional Faces (KDEF) and the second for the current version of the model is the Facial Expression Regonition Challenge (fer2013) dataset from Kaggel.
+
+The KDEF dataset is a set of totally 4900 pictures of human facial expressions of emotion. The material was developed in 1998 by Daniel Lundqvist, Anders Flykt and Professor Arne Öhman at Karolinska Institutet, Department of Clinical Neuroscience, Section of Psychology, Stockholm, Sweden. The set contains 70 individuals, each displaying 7 different emotional expressions, each expression being photographed (twice) from 5 different angles. This set provided a starting point for developing a working model and created a starting point for expanding the rest of the product. However, the small size and only two models did not provide enough depth to train an effective model. 
+
+The fer2013 dataset consists of 28,709 examples, and was prepared by Pierre-Luc Carrier and Aaron Courville, as part of an ongoing research project. The data consists of 48x48 pixel grayscale images of faces. The faces have been automatically registered so that the face is more or less centered and occupies about the same amount of space in each image. This dataset is significantly more robust. The number of participants created a greater diversity for the model to recognize more faces and provide significantly better results. 
+
 ### Conv2D Neural Network
 ### Server
 ### Client
