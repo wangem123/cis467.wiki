@@ -56,7 +56,10 @@ Earlier Versions of the integrated project suffered from poor performance as the
 
 The solution ended up being to use python's multiprocessing libraries and queues to distribute the load. This resulted in the application starting up in a few seconds and the UI being instantly responsive.
 
-### Technical Growth // two areas
+### Technical Growth 
+The first area of technical growth was in the development of the CNN. Only one group member had any previous experience with creating a Neural Network, and the other two had none. This opened up the door for two members to get some experience, learn, and see how a network is created and trained. This was also an opportunity for all members to actually utilize a created model inside a working program. The initial model was a simple one, but as more research was done into the more complicated network models, the model being used is based on the framework for one of the more advanced model concepts used in real world applications. The evolution and understanding of the different layers and how they interact within a CNN is the first area of technical growth.
+ 
+The second area of technical growth is less specific, and therefor, more applicable to any future project. This area is gaining the experience and beginning to train the skill of analyzing a job and breaking it down into a manageable project. This project started out as a high level goal with a little information on where to start and no information on what would happen in the middle of the project. Learning to deconstruct the projects, come up with goals, and achieve those goals would be the second area of technical growth that this project taught us. 
 
 #### Joel Vander Klipp
 
