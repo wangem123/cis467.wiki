@@ -19,6 +19,14 @@ The KDEF dataset is a set of totally 4900 pictures of human facial expressions o
 The fer2013 dataset consists of 28,709 examples, and was prepared by Pierre-Luc Carrier and Aaron Courville, as part of an ongoing research project. The data consists of 48x48 pixel grayscale images of faces. The faces have been automatically registered so that the face is more or less centered and occupies about the same amount of space in each image. This dataset is significantly more robust. The number of participants created a greater diversity for the model to recognize more faces and provide significantly better results. 
 
 ### Conv2D Neural Network
+The initial model for the CNN was based on the work of the Virtual Geometry Group. The VGG model is comprised of three Conv2D layers followed by a MaxPooling layer. This pattern is repeated three times, looking at increasingly larger portions of the image with smaller steps. Finally, the a Flatten layer, followed by a Dense layer, a MaxDropout layer, and the final Dense layer to get the possible outputs of the model down to the possible 7 are added at the end. While this model was able to be trained and used, it was lacking in accuracy and, most importantly, speed for real time processing. 
+
+The current model is based on the Xception model, which is an improvement over the Inception CNN model in terms of speed to facilitate the real time processing speed required for the program. The Xception model starts with a Conv2D, BatchNormalization, and Activation layers, which are repeated once. It then moves into repeating module sequence four times. 
+
+Each module doubles the size of image segment being analysed. The modules create a residual layer looking at the input from the previous segment comprised of a Conv2D and BatchNormalization layer. The main part of the module goes through a sequence of SeparableConv2D, BatchNormalization, Activation, SeparableConv2D, BatchNormalization, MaxPooling. This is then has the residual added to the end before continuing to the next module. Finally, a Conv2D layer is used to reduce the outputs to the required 7 for the different emotions, followed by a GlobalAveragePooling layer, and the final Activation layer to end the model. 
+
+Changing to the Xception model created a significant increase in both accuracy and performance. The final accuracy for training data is 66% and 58% on the testing data. The current standard for training data is around the 65% mark. To increase the accuracy while the program is running, an array is created to hold a sequence of outputs from the CNN. The array is then analysed and the most common output is then chosen as the prediction to report and send across the network. This allows for variance and incorrect predictions to be ignored and increases the likelihood of accurate predictions.
+
 ### Server
 ### Client
 ### GUI
