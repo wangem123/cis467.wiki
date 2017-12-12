@@ -52,9 +52,17 @@ The GUI uses the python pygame and tkinter libraries to construct a simple UI di
 
 ### Performance
 
-// talk about the incredibly slow performance and start up time with threading and how multiprocessing fixed that
+Earlier Versions of the integrated project suffered from poor performance as the limitations of the GUI became apparent. The tkinter library is mandated to process on the main thread, and is not considered thread-safe. The main action loop for the window makes it function like a while loop and caused issues with multi-threading. The result was a < 5 minute startup time and poor responsiveness in the UI. 
+
+The solution ended up being to use python's multiprocessing libraries and queues to distribute the load. This resulted in the application starting up in a few seconds and the UI being instantly responsive.
 
 ### Technical Growth // two areas
+
+#### Joel Vander Klipp
+
+Prior to this semester I had little experience integrating multiple different components of an application together as past group work has been all in one package. This semester forced me to learn about how to plan to put modular components together and make them work in tandem. Despite the fact that The resulting code was less than clean, it has made me consider design decisions and best practice for projects I will take on in the future.
+
+Related to that, I learned a lot about project planning. Since this was larger in scope than anything I have taken on before, it helped me to learn about what good planning can do for a project, and how clear communication can be important to the success of the project.
 
 ## Ethics Reflection 
 // give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project
@@ -62,7 +70,11 @@ The GUI uses the python pygame and tkinter libraries to construct a simple UI di
 
 * 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
+We were careful to make realistic goals for each sprint and for the project as a whole. Where we did not meet our expectations, we reevaluated and shifted.
+
 * 3.07. Strive to fully understand the specifications for software on which they work.
+
+Each library and technology we integrated was researched before implementation.
 
 * 3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
 
@@ -95,6 +107,8 @@ The largest difficulty at the start of the project was finding a suitable datase
 
 
 ### Possible future enhancements
+
+On a basic level, the UI is very rudimentary and could be reworked into something much more visually pleasing and effective. We could also implement an id system to better identify who you are connecting to. As well, the program is at the moment limited to only one-on-one connections, and could be expanded to group chats.
 
 In the future, adding a voice option to the client would allow for the same kind of enhancement to a voice conversation as with the chat function. Additionally, a mobile application would fit much better into the current computing market. An app which would be able to access the front facing camera on a phone in place of the webcam with the same, or better, chat functionally would be able to have increased demand in the market compared to a chat program for a computer. Being able to link the computer version to the phone version would also allow for further reach into the marketplace. The issue with this would be the computing power required to have the model analyse the images in an efficient manor.
 
