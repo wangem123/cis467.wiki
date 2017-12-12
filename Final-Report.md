@@ -29,15 +29,26 @@ Changing to the Xception model created a significant increase in both accuracy a
 
 ### Server
 
-// describe the server and what it does
+The general design of the server is to do minimal processing, and only serve as a go-between for the clients, so as to avoid a heavy load on the server provided many concurrent users.
+
+Our server uses standard python UDP protocols to allow the user to declare a port number, and allow clients to connect. The server assigns clients with a random sequential id number on connecting, which is used to identify and connect to one another. The list of clients with their sockets and addresses are kept in a dictionary.
+
+To handle the various commands that the clients may request (messages, sending emotions, asking for a list of clients, and quitting), the server makes use of several functions and custom headers to interpret the intent of each message. Each message recieved by the server is screened for a header message which determines the intent of the message. For example, a message with a header "lst" is interpreted as a request for a client list, and the server responds by sending the client a list of connected client ids.
 
 ### Client
 
-// describe the client and what it does
+The client serves as the coordinator for the interactions between the server, the GUI, and the CNN processing. To handle the multiple processes, it implements multiprocessing and shared queues to handle the transfer of data.
+
+On startup of the client, queues are instantiated for each direction of communication between the server and the client, and the CNN and the client. due to limitations of the GUI, it is run as the main process on the client, and does not need a queue. afterwards, processes are spawned off for the server handler (for incoming messages), message handler (for outgoing messages), the CNN, and the GUI is instantiated last. 
+
+The client uses the same headers on each message as the server, allowing for clear coordination of messaging between processes. The client's message handler pulls from the CNN queue and appends an "emo" header to the front, and sends it on to the server. The message queue also serves to take messages from the GUI, append appropriate headers, and send them on. 
+
+The server handler takes incoming messages from the server and passes them on to the GUI along with their headers. It also serves as a useful stopping point for debugging possible issues.
 
 ### GUI
+The GUI serves as the display for the user's webcam and the emoji of their partner, as well as the chat. It also allows the user to conveniently connect to another user.
 
-// describe the GUI
+The GUI uses the python pygame and tkinter libraries to construct a simple UI displaying the needed elements. Data from messages sent, connecting to other users, and the feed from the user are all sent to their respective queues to either be processed by the CNN or to be sent on through the client on to the server.
 
 ### Performance
 
