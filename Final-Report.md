@@ -7,8 +7,8 @@ EmoChat is a pseudo-anonymous chat program that seeks to enhance instant messagi
 # EmoChat
 ### Dataset
 ### Conv2D Neural Network
-### Client
 ### Server
+### Client
 ### GUI
 ### Performance
 ### Security
