@@ -76,16 +76,19 @@ Related to that, I learned a lot about project planning. Since this was larger i
   * Each library and technology we integrated was researched before implementation.
 
 * 3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
-  * 
+  * Created accurate sprint reports that documented problems encountered and steps taken to solve them. 
+
 * 7.03. Credit fully the work of others and refrain from taking undue credit.
-  * 
+  * Credit done by individuals was given, and source material for CNN model is documented in the README.
+
 * 7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
-  * 
+  * Read articles about methods used to create CNN by outside sources. Seek advice from Laurence and Dr. Kalafut to troubleshoot connection issue on GVSU network. 
+
 * 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
   *
 
 * 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
-  *
+  * Use the Sprint reports to 
 
 ## Teamwork Reflection
 // How have you grown as professionals in your ability to work on a team?
