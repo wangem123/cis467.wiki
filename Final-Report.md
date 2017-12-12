@@ -61,12 +61,6 @@ The first area of technical growth was in the development of the CNN. Only one g
  
 The second area of technical growth is less specific, and therefor, more applicable to any future project. This area is gaining the experience and beginning to train the skill of analyzing a job and breaking it down into a manageable project. This project started out as a high level goal with a little information on where to start and no information on what would happen in the middle of the project. Learning to deconstruct the projects, come up with goals, and achieve those goals would be the second area of technical growth that this project taught us. 
 
-#### Joel Vander Klipp
-
-Prior to this semester I had little experience integrating multiple different components of an application together as past group work has been all in one package. This semester forced me to learn about how to plan to put modular components together and make them work in tandem. Despite the fact that The resulting code was less than clean, it has made me consider design decisions and best practice for projects I will take on in the future.
-
-Related to that, I learned a lot about project planning. Since this was larger in scope than anything I have taken on before, it helped me to learn about what good planning can do for a project, and how clear communication can be important to the success of the project.
-
 ## Ethics Reflection 
 // give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project
 * 1.01. Accept full responsibility for their own work
@@ -94,8 +88,11 @@ Related to that, I learned a lot about project planning. Since this was larger i
   * Use the Sprint reports to document progress, errors encounters, and methods to resolve them.
 
 ## Teamwork Reflection
-// How have you grown as professionals in your ability to work on a team?
-### Joel Vander Klipp
+
+#### Joel Vander Klipp
+Prior to this semester I had little experience integrating multiple different components of an application together as past group work has been all in one package. This semester forced me to learn about how to plan to put modular components together and make them work in tandem. Despite the fact that The resulting code was less than clean, it has made me consider design decisions and best practice for projects I will take on in the future.
+
+Related to that, I learned a lot about project planning. Since this was larger in scope than anything I have taken on before, it helped me to learn about what good planning can do for a project, and how clear communication can be important to the success of the project.
 
 ### Alexander Vansteel
 
