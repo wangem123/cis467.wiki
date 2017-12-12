@@ -85,10 +85,10 @@ Related to that, I learned a lot about project planning. Since this was larger i
   * Read articles about methods used to create CNN by outside sources. Seek advice from Laurence and Dr. Kalafut to troubleshoot connection issue on GVSU network. 
 
 * 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
-  *
+  * Retooled the client to run with multiprocessing instead of threading to improve performance and reliability while loading the program. 
 
 * 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
-  * Use the Sprint reports to 
+  * Use the Sprint reports to document progress, errors encounters, and methods to resolve them.
 
 ## Teamwork Reflection
 // How have you grown as professionals in your ability to work on a team?
