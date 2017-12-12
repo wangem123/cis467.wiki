@@ -27,7 +27,21 @@ The fer2013 dataset consists of 28,709 examples, and was prepared by Pierre-Luc 
 ### Technical Growth // two areas
 
 ## Ethics Reflection
+* 1.01. Accept full responsibility for their own work
 
+* 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+* 3.07. Strive to fully understand the specifications for software on which they work.
+
+* 3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+
+* 7.03. Credit fully the work of others and refrain from taking undue credit.
+
+* 7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
+
+* 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
+* 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
 ## Teamwork Reflection
 
 ### Joel Vander Klipp
