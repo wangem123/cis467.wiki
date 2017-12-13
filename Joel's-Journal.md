@@ -82,4 +82,10 @@ Github bootcamp
 ##### 11/29 (30 min)
 - finished work on poster, added "tech used" section
 
-Total Time: 52 hours 25 min
+##### 12/12 (4 hours)
+- worked on video, contributed to final report
+
+##### 12/13 (3 hours)
+- finished video, final touches on final report
+
+Total Time: 60 hours 25 min
