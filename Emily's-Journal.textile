@@ -43,4 +43,6 @@ Learning about TKinter and creating a simple GUI
 2 hours
 Meeting with group and getting GUI to display emojis
 
+10/
+
 Total Time: 20 hours and 50 minutes
