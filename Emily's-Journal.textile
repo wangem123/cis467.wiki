@@ -63,7 +63,11 @@ Worked on client and server.  Looked at the new code from Joel
 4 hours 
 Researched Tkinter and new python UI designs
 
-11/28
+11/21
+3 hours
+Editing UI and researching more python UI
+
+12/6
 2 hour
 Worked on presentation poster
 
@@ -75,4 +79,4 @@ Worked on final presentation slides
 4 hours
 Added to final report
 
-Total Time: 43 hours and 50 minutes
+Total Time: 46 hours and 50 minutes
