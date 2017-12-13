@@ -43,6 +43,32 @@ Learning about TKinter and creating a simple GUI
 2 hours
 Meeting with group and getting GUI to display emojis
 
-10/
+10/17
+1 hour 
+Looked at project design document and made some suggestions
 
-Total Time: 20 hours and 50 minutes
+10/20
+1 hour
+Looked at Joel's code for his python client and server.  Created own python client and server
+
+10/21
+2 hours 
+Created a simple server and client for python
+
+10/27
+2 hours
+Worked on client and server.  Looked at the new code from Joel
+
+11/20
+2 hours 
+Researched Tkinter and new python UI designs
+
+11/28
+1 hour
+Worked on presentation poster
+
+12/12
+2 hours
+Added to final report
+
+Total Time: 40 hours and 50 minutes
