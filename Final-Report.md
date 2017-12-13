@@ -99,6 +99,9 @@ Initially I planned on using this project to gain more experience with AI and a 
 This project gave me experience setting up a multi module project and really made me think about how and why code is organised the way that it is. It gave me an appreciation for taking the time to plan out the bigger picture aspects of how the repository will be laid out. Having to go back through code and refactor it to improve organization can be an exponential pain. 
 
 ### Emily Wang
+With no previous experience with CNNs or any kind of machine learning, I was excited to learn an entirely new field in Computer Science.  I underestimated the amount of research and reading necessary to understand CNNs.  This made progress seem nonexistent because I was constantly reading and trying to understand new concepts.  
+
+However, since I have never started a project with so many different parts and so large, I have learned the necessities in planning when coding a large project.  With so many different modules, it made planning and organization a necessity.  Without it, the code started to become unmanageable.  This project has taught me how to plan for the future.  
 
 ## Conclusion
 ### Lessons learned
