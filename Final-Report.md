@@ -106,7 +106,7 @@ However, since I have never started a project with so many different parts and s
 ## Conclusion
 ### Lessons learned
 
-
+As a whole, our team gained valuable lessons in project management and planning as each of us described in our Teamwork Reflections. The whole of project planning and coordination was largely underestimated by our group, and caused headaches at the start of the semester. This has given us an appreciation of good design principles, and the necessity of organization, planning, and coordination.
 
 ### Major difficulties
 
@@ -114,16 +114,10 @@ The largest difficulty at the start of the project was finding a suitable datase
 
 ### Things to do differently
 
-
+Were we to go back and restart the project, we would begin with a far more structured approach. Our understanding of the technologies and how they may fit together as a whole were okay, but our lack of specific planning created challenges. We would create specific plans for each module, and define interfaces for each function prior to programming to ensure easier integration.
 
 ### Possible future enhancements
 
 On a basic level, the UI is very rudimentary and could be reworked into something much more visually pleasing and effective. We could also implement an id system to better identify who you are connecting to. As well, the program is at the moment limited to only one-on-one connections, and could be expanded to group chats.
 
-In the future, adding a voice option to the client would allow for the same kind of enhancement to a voice conversation as with the chat function. Additionally, a mobile application would fit much better into the current computing market. An app which would be able to access the front facing camera on a phone in place of the webcam with the same, or better, chat functionally would be able to have increased demand in the market compared to a chat program for a computer. Being able to link the computer version to the phone version would also allow for further reach into the marketplace. The issue with this would be the computing power required to have the model analyse the images in an efficient manor.
-
-### Keys for success
-
-
-
-### Things we wish we had known
+In the future, adding a voice option to the client would allow for the same kind of enhancement to a voice conversation as with the chat function. Additionally, a mobile application would fit much better into the current computing market. An app which would be able to access the front facing camera on a phone in place of the webcam with the same, or better, chat functionally would be able to have increased demand in the market compared to a chat program for a computer. Being able to link the computer version to the phone version would also allow for further reach into the marketplace. The issue with this would be the computing power required to have the model analyse the images in an efficient manner.
