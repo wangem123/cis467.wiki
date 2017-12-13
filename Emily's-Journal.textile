@@ -67,8 +67,12 @@ Researched Tkinter and new python UI designs
 2 hour
 Worked on presentation poster
 
+12/10
+2 hour
+Worked on final presentation slides
+
 12/12
 4 hours
 Added to final report
 
-Total Time: 40 hours and 50 minutes
+Total Time: 43 hours and 50 minutes
